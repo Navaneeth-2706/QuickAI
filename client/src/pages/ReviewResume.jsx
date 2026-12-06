@@ -29,10 +29,10 @@ const ReviewResume = () => {
         setContent(data.content)
       }
       else{
-        toast.error(data.messge)
+        toast.error(data.message)
       }
     } catch (error) {
-      toast.error(error.messge)
+      toast.error(error.message)
     }
     setLoading(false)
   }
@@ -75,7 +75,7 @@ const ReviewResume = () => {
             <div className='flex-1 flex justify-center items-center'>
               <div className='text-sm flex flex-col items-center gap-4 text-gray-400'>
                 <FileText className='w-9 h-9'/>
-                <p>Upload an image and click "Review Resume" to get started</p>
+                <p>Upload a PDF and click "Review Resume" to get started</p>
               </div>
 
             </div>

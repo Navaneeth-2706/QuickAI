@@ -46,7 +46,7 @@ const RemoveObject = () => {
       {/* left col */}
       <form onSubmit={onSubmitHandler} className='w-full max-w-lg p-4 bg-white rounded-lg border border-gray-200'>
         <div className='flex items-center gap-4'>
-          <Sparkles className='w-6 text-[#4A7AFF]'/>
+          <Sparkles className='w-6 text-[#eab308]'/>
           <h1 className='text-xl font-semibold'>Object Removal</h1>
         </div>
         <p className='mt-5 text-sm font-medium'>Upload Image</p>
@@ -56,7 +56,7 @@ const RemoveObject = () => {
         <p className='mt-5 text-sm font-medium'>Describe Object to Remove</p>
         <textarea onChange={(e)=>setObject(e.target.value)} value={object} rows={4} className='w-full p-2 px-3 mt-2 outline-none text-sm rounded-md border border-gray-300' 
         placeholder='eg:car in the background, free from the image' required />
-        <button disabled={loading} className='w-full flex justify-center items-center gap-3 bg-gradient-to-r from-[#F6AB41] to-[#FF4938] 
+        <button disabled={loading} className='w-full flex justify-center items-center gap-3 bg-gradient-to-r from-[#F6AB41] to-[#eab308] 
         text-white px-4 py-2 mt-4 text-sm rounded-lg transition cursor-pointer'>
           {
             loading?<span className='w-4 h-4 my-1 rounded-full border-2 border-t-transparent animate-spin'></span>
@@ -68,7 +68,7 @@ const RemoveObject = () => {
       {/* right col */}
       <div className='w-full max-w-lg p-4 bg-white rounded-lg flex flex-col border border-gray-200 min-h-94 '>
         <div className='flex items-center gap-3'>
-          <Scissors className='w-5 h-5 text-[#4A7AFF]'/>
+          <Scissors className='w-5 h-5 text-[#eab308]'/>
           <h1 className='text-xl font-semibold'>Processed Image</h1>
         </div>
         {

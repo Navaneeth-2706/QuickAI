@@ -16,7 +16,7 @@ const Hero = () => {
       </div>
       <div className='flex flex-wrap justify-center gap-6 text-sm max-sm:text-l'>
         <button onClick={()=>navigate('/ai')}  className='bg-primary text-white px-10 py-3 rounder-lg hover:scale-102 active:scale-95 transition cursor-pointer'>Start Creating now</button>
-        <button className='bg-white text-black px-10 py-3 rounder-lg border-gray-600 hover:scale-102 active:scale-95 transition cursor-pointer'>Watch demo</button>
+        <button disabled>Watch demo- Coming Soon</button>
       </div>
       <div className='flex items-center gap-5 mt-8 mx-auto text-gray-700'>
         <img src={assets.user_group} alt="" className='h-8'/> Trusted by 10K+ people

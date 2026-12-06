@@ -5,7 +5,7 @@ import star_icon from "./star_icon.svg";
 import star_dull_icon from "./star_dull_icon.svg";
 import profile_img_1 from "./profile_img_1.png";
 import arrow_icon from "./arrow_icon.svg";
-import { SquarePen, Hash, Image, Eraser, Scissors, FileText } from 'lucide-react'
+import { Shrink,SquarePen, Hash, Image, Eraser, Scissors, FileText } from 'lucide-react'
 import ai_gen_img_1 from "./ai_gen_img_1.png";
 import ai_gen_img_2 from "./ai_gen_img_2.png";
 import ai_gen_img_3 from "./ai_gen_img_3.png";
@@ -55,6 +55,13 @@ export const AiToolsData = [
         Icon: Scissors,
         bg: { from: '#5C6AF1', to: '#427DF5' },
         path: '/ai/remove-object'
+    },
+    {
+        title: 'Image Compressor',
+        description: 'Compress images instantly to reduce file size without compromising visual quality.',
+        Icon: Shrink,
+        bg: { from: '#F43F5E', to: '#F43F5E' },
+        path: '/ai/image-compressor'
     },
     {
         title: 'Resume Reviewer',

@@ -58,7 +58,7 @@ const WriteArticle = () => {
         placeholder='The future of artificial intelligence is...' required/>
         <p className='mt-3 text-sm font-medium'>Article length</p>
 
-        <div className='mt-3 flex gap-3 flex-wrap sm:max-w-9/11'>
+        <div className='mt-2 flex gap-3 flex-wrap sm:max-w-9/11'>
           {articleLength.map((item,index)=>(
             <span onClick={()=>setSelectedLength(item)}
              className={`text-xs px-4 py-1 border rounded-full cursor-pointer 

@@ -95,23 +95,23 @@ const GenerateImages = () => {
                 
               </div>
 
-              <div>
-                {
-                  !content?(
-                    <div className='flex-1 flex justify-center items-center'>
-                      <div className='text-sm flex flex-col items-center gap-4 text-gray-400'>
-                        <Image className='w-9 h-9'/>
-                        <p>Describe an image and click "Generate Image" to get started</p>
-                      </div>
-            
+              
+              {
+                !content?(
+                  <div className='flex-1 flex justify-center items-center'>
+                    <div className='text-sm flex flex-col items-center gap-4 text-gray-400'>
+                      <Image className='w-9 h-9'/>
+                      <p>Describe an image and click "Generate Image" to get started</p>
                     </div>
-                  ):(
-                    <div className='mt-3 h-full'>
-                      <img src={content} alt= "image" className='w-full h-full'/>
-                    </div>
-                  )
-                }
-              </div>
+          
+                  </div>
+                ):(
+                  <div className='mt-3 h-full'>
+                    <img src={content} alt= "image" className='w-full h-full'/>
+                  </div>
+                )
+              }
+              
             </div>
             
           </div>
